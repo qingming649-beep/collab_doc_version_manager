@@ -1,0 +1,17 @@
+{
+  "doc_id": "doc2",
+  "title": "第二个文档",
+  "current_version_id": "1229a30b",
+  "versions": [
+    {
+      "version_id": "1229a30b",
+      "content": "文档二的初始内容",
+      "author": "王五",
+      "created_at": "2026-05-02T11:27:46.135899",
+      "parent_id": null,
+      "message": "创建文档二"
+    }
+  ],
+  "created_at": "2026-05-02T11:27:46.135899",
+  "updated_at": "2026-05-02T11:27:46.135899"
+}
